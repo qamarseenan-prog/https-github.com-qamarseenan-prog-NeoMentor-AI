@@ -1,0 +1,7 @@
+{
+  "name": "NeoMentor AI",
+  "description": "A smart learning path generator and expert coding assistant in Roman Urdu with multimodal capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
